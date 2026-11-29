@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Janesh M | **Reg. No.:** | 26017589 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 29.11.2026 | **Batch / Section:** | 260DJ150 |
 
 ---
 
